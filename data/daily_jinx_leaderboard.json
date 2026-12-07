@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-06T03:08:42.306Z",
-  "source_updated_at": "2026-12-06 11:08:39",
-  "settled_through": "2026-12-05",
+  "updated_at": "2026-12-07T03:09:23.490Z",
+  "source_updated_at": "2026-12-07 11:09:21",
+  "settled_through": "2026-12-06",
   "ledger_sync": true,
   "refresh_mode": "incremental",
   "leaderboard": [
